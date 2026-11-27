@@ -37,11 +37,9 @@ p {
   font-size: 18px;
   line-height: 1.5;
   text-align: center;
-  
 }
 
 .paragraph-description {
-
   background: var(--tertiary-color);
   padding: 20px;
   border-radius: 4px;
@@ -49,7 +47,6 @@ p {
   line-height: 1.5;
   text-align: center;
 }
-
 
 .navigation-links {
   display: flex;
@@ -81,10 +78,8 @@ p {
   box-shadow: var(--box-shadow);
   color: white;
   text-decoration: none;
-  margin: 20px;
   border-radius: 4px;
   padding: 20px 15px;
-
 }
 
 .homepage-link {
